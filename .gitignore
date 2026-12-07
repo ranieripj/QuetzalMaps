@@ -1,0 +1,21 @@
+# Dados privados e arquivos de jogo
+*.[gG][bB][aA]
+*.[sS][aA][vV]
+*.sav.*
+*.srm
+*.state*
+*.ss[0-9]*
+*.rtc
+*.bin
+*.zip
+*.7z
+*.rar
+.env
+.env.*
+BASES_ORIGINAIS/
+PROXIMO_ESTADO/
+CONTINUIDADE*/
+INTEGRACAO*/
+*ROM_e_Saves*
+*VALIDACAO_TECNICA*
+*MANIFESTO_SHA256*
