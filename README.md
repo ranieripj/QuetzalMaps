@@ -9,7 +9,18 @@
 
 Ferramenta independente de fãs para **Pokémon Quetzal PT-BR Alpha 9 v1**, concebida para reunir exploração, consulta, planejamento e edição de saves em uma única interface HTML.
 
-> Preparação do lançamento público em andamento. Os arquivos de distribuição ainda não estão disponíveis neste repositório.
+> **Versão 1.0.0 disponível!** Consulte o [portal oficial](https://ranieripj.github.io/QuetzalMaps/) ou a [Release v1.0.0](https://github.com/ranieripj/QuetzalMaps/releases/tag/v1.0.0).
+
+## Downloads
+
+| Arquivo | Tamanho |
+| --- | ---: |
+| [Kit de Uso — ZIP](https://github.com/ranieripj/QuetzalMaps/releases/download/v1.0.0/QuetzalMaps_Integrado_1.0.0_Kit_de_Uso.zip) | 39,42 MiB |
+| [Manual visual — PDF](https://github.com/ranieripj/QuetzalMaps/releases/download/v1.0.0/QuetzalMaps_1.0.0_Manual_Visual_PC_e_Mobile.pdf) | 3,93 MiB |
+| [Manual completo — TXT](https://github.com/ranieripj/QuetzalMaps/releases/download/v1.0.0/LEIA-ME_QUETZALMAPS_1.0.0_MANUAL_COMPLETO.txt) | 71 KiB |
+| [Manifesto SHA-256](https://github.com/ranieripj/QuetzalMaps/releases/download/v1.0.0/SHA256SUMS.txt) | 335 bytes |
+
+Extraia o kit e abra o HTML no navegador. A ferramenta funciona offline; a execução diretamente no portal ainda não está disponível.
 
 ## Funcionalidades
 
@@ -53,9 +64,7 @@ As capturas mobile foram obtidas com uma tela emulada no Chromium. Clique nas im
 
 ## Como utilizar
 
-Após a disponibilização do pacote autorizado:
-
-1. Baixe o kit da versão correspondente na seção Releases.
+1. Baixe o [Kit de Uso v1.0.0](https://github.com/ranieripj/QuetzalMaps/releases/download/v1.0.0/QuetzalMaps_Integrado_1.0.0_Kit_de_Uso.zip).
 2. Extraia o ZIP e abra o HTML integrado em um navegador compatível.
 3. Navegue pelo Atlas ou pela Pokédex sem precisar importar um save.
 4. Para editar, importe uma **cópia** do seu arquivo .sav.
@@ -68,10 +77,10 @@ No computador, use mouse e teclado. No celular, utilize os controles por toque. 
 - [Notas de lançamento v1.0.0](docs/RELEASE_v1.0.0.md)
 
 - [Guia rápido de utilização — PC e Mobile](docs/GUIA_RAPIDO.md)
-- [Portal de apresentação — código HTML](docs/index.html) (ainda não hospedado)
+- [Portal oficial](https://ranieripj.github.io/QuetzalMaps/)
 
-- Manual visual PC e Mobile (PDF): previsto para o pacote de lançamento.
-- Manual completo (TXT): previsto para o pacote de lançamento.
+- [Manual visual PC e Mobile (PDF)](https://github.com/ranieripj/QuetzalMaps/releases/download/v1.0.0/QuetzalMaps_1.0.0_Manual_Visual_PC_e_Mobile.pdf)
+- [Manual completo (TXT)](https://github.com/ranieripj/QuetzalMaps/releases/download/v1.0.0/LEIA-ME_QUETZALMAPS_1.0.0_MANUAL_COMPLETO.txt)
 - [Notas da versão](docs/VERSAO_1.0.0.md)
 - [Segurança e privacidade](docs/SEGURANCA.md)
 
@@ -89,7 +98,7 @@ O editor é destinado à versão de ROM indicada. Outros builds podem utilizar e
 
 ## Projeto independente
 
-QuetzalMaps não é afiliado, patrocinado ou endossado pelos titulares de Pokémon ou pelos desenvolvedores de Pokémon Quetzal. Marcas, personagens e recursos de terceiros pertencem aos respectivos titulares. Nenhuma ROM ou save pessoal integra a distribuição pública planejada. A redistribuição de recursos extraídos do jogo depende da revisão dos direitos e permissões aplicáveis.
+QuetzalMaps não é afiliado, patrocinado ou endossado pelos titulares de Pokémon ou pelos desenvolvedores de Pokémon Quetzal. Marcas, personagens e recursos de terceiros pertencem aos respectivos titulares. Nenhuma ROM ou save pessoal integra o kit de uso. A redistribuição de recursos extraídos do jogo depende da revisão dos direitos e permissões aplicáveis.
 
 Desenvolvimento: **RaNiMuCo1929Pasi**  
 Versão oficial do projeto: **1.0.0 — 05/12/2026**
