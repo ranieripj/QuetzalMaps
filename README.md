@@ -23,6 +23,34 @@ Ferramenta independente de fãs para **Pokémon Quetzal PT-BR Alpha 9 v1**, conc
 
 A versão 1.0.0 reúne 1.175 mapas, 1.528 registros de espécies/formas e 839 golpes, conforme o inventário técnico do projeto.
 
+## Conheça o QuetzalMaps por dentro
+
+Capturas reais da versão 1.0.0. As telas do Editor utilizam um save de referência para demonstração, sem disponibilizar o arquivo de save.
+
+### Computador
+
+**Atlas interativo — exploração, mapas e encontros**
+
+[![Atlas no computador](GALERIA/atlas_pc_miniatura.png)](GALERIA/atlas_pc_miniatura.png)
+
+**Pokédex avançada — consulta e filtros**
+
+[![Pokédex avançada no computador](GALERIA/pokedex_pc.png)](GALERIA/pokedex_pc.png)
+
+**Editor de Save — caixas do PC e mochila**
+
+| Caixas do PC | Mochila |
+| --- | --- |
+| [![Caixas do PC](GALERIA/editor_pc_caixas.png)](GALERIA/editor_pc_caixas.png) | [![Mochila](GALERIA/editor_pc_mochila.png)](GALERIA/editor_pc_mochila.png) |
+
+### Mobile
+
+| Atlas | Pokédex | Perfil e campanha |
+| :---: | :---: | :---: |
+| <img src="GALERIA/atlas_mobile_miniatura.png" width="220" alt="Atlas mobile"> | <img src="GALERIA/pokedex_mobile_miniatura.png" width="220" alt="Pokédex mobile"> | <img src="GALERIA/editor_mobile_perfil.png" width="220" alt="Editor de perfil mobile"> |
+
+As capturas mobile foram obtidas com uma tela emulada no Chromium. Clique nas imagens de PC ou abra os arquivos da [galeria completa](GALERIA/) para visualizar os detalhes.
+
 ## Como utilizar
 
 Após a disponibilização do pacote autorizado:
@@ -36,6 +64,8 @@ Após a disponibilização do pacote autorizado:
 No computador, use mouse e teclado. No celular, utilize os controles por toque. A compatibilidade mobile foi avaliada em navegador com tela emulada; não há garantia de funcionamento em todos os dispositivos.
 
 ## Documentação
+
+- [Notas de lançamento v1.0.0](docs/RELEASE_v1.0.0.md)
 
 - [Guia rápido de utilização — PC e Mobile](docs/GUIA_RAPIDO.md)
 - [Portal de apresentação — código HTML](docs/index.html) (ainda não hospedado)
