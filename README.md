@@ -37,10 +37,21 @@ No computador, use mouse e teclado. No celular, utilize os controles por toque. 
 
 ## Documentação
 
+- [Guia rápido de utilização — PC e Mobile](docs/GUIA_RAPIDO.md)
+- [Portal de apresentação — código HTML](docs/index.html) (ainda não hospedado)
+
 - Manual visual PC e Mobile (PDF): previsto para o pacote de lançamento.
 - Manual completo (TXT): previsto para o pacote de lançamento.
 - [Notas da versão](docs/VERSAO_1.0.0.md)
 - [Segurança e privacidade](docs/SEGURANCA.md)
+
+## Fluxo seguro de utilização
+
+```mermaid
+flowchart LR
+  A[Atlas e Pokédex] --> B[Consulta e planejamento]
+  C[Cópia do save] --> D[Editor] --> E[Prévia e validação] --> F[Novo save]
+```
 
 ## Segurança e limitações
 
