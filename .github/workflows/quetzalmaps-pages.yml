@@ -1,0 +1,68 @@
+name: Publicar QuetzalMaps no GitHub Pages
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: quetzalmaps-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Configurar Pages
+        uses: actions/configure-pages@v5
+      - name: Preparar site e verificar HTML oficial
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p _site/docs _site/app
+          cp index.html _site/index.html
+          cp docs/index.html _site/docs/index.html
+          cp -r GALERIA _site/GALERIA
+          touch _site/.nojekyll
+          curl --fail --location --retry 3 --output kit.zip 'https://github.com/ranieripj/QuetzalMaps/releases/download/v1.0.0/QuetzalMaps_Integrado_1.0.0_Kit_de_Uso.zip'
+          echo '63e090ce20ccc5aa8f4def7e11751c9d8fc9e1b37949d0b7aa28daf53106453c  kit.zip' | sha256sum -c -
+          python3 - <<'PY'
+          from pathlib import Path, PurePosixPath
+          import hashlib, zipfile
+          with zipfile.ZipFile('kit.zip') as z:
+              names = [n for n in z.namelist() if PurePosixPath(n).name == 'QuetzalMaps_Integrado_1.0.0.html']
+              if len(names) != 1:
+                  raise SystemExit('HTML oficial ausente ou duplicado no kit')
+              data = z.read(names[0])
+          expected = 'b8f17389e48e39258397285a81e5f41f21afa6aadb4e5e6755bce6550037d504'
+          if hashlib.sha256(data).hexdigest() != expected:
+              raise SystemExit('SHA-256 do HTML divergente')
+          Path('_site/app/index.html').write_bytes(data)
+          p = Path('_site/docs/index.html')
+          html = p.read_text(encoding='utf-8')
+          old = '<div class="actions">'
+          if html.count(old) != 1:
+              raise SystemExit('Portal mudou: conferir local do botao')
+          html = html.replace(old, old + '<a class="btn" href="../app/">Utilizar online</a>', 1)
+          html = html.replace('A execução diretamente no portal ainda não está disponível.', 'Também é possível abrir a ferramenta diretamente no navegador. A primeira abertura transfere cerca de 63 MB; mantenha um backup dos saves e teste a cópia exportada.')
+          p.write_text(html, encoding='utf-8')
+          print('HTML oficial verificado, sem alterações:', len(data), 'bytes')
+          PY
+      - name: Enviar artefato Pages
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - name: Implantar portal
+        id: deployment
+        uses: actions/deploy-pages@v4
